@@ -1,2 +1,2 @@
-[wiki Home](https://github.com/agsit/SPWB/wiki)<br>
-[Installation Options](https://github.com/agsit/SPWB/wiki/Installation-Options)
+[wiki Home](https://github.com/Charette-AI-Group/SPWB/wiki)<br>
+[Installation Options](https://github.com/Charette-AI-Group/SPWB/wiki/Installation-Options)

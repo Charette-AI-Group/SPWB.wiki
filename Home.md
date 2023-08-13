@@ -1,6 +1,6 @@
 # Welcome to the SPWB wiki!
 
-In this wiki, you will find various instructions for installing and using the **S**ignal **P**rocessing **W**ork **B**ench software, refer to as [SPWB](https://agsit.github.io/SPWB/).
+In this wiki, you will find various instructions for installing and using the **S**ignal **P**rocessing **W**ork **B**ench software, refer to as [SPWB](https://charette-ai-group.github.io/SPWB/).
 
 <br>
 <br>
